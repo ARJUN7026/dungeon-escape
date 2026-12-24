@@ -13,5 +13,5 @@ Arrow keys / WASD. Press **P** to pause and **R** to restart. Your best score is
 ## Project
 
 - Game type: Find the key in the dungeon maze and reach the exit.
-- Source: `index.html` (self-contained HTML, CSS, and JavaScript)
+- Source: `index.html` (self-contained browser technologies)
 - License: MIT
